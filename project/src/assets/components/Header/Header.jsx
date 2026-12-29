@@ -9,7 +9,17 @@ export const Header = () => {
     <div className="container-fluid w-100">
       <nav className="navbar navbar-expand-lg bg-light" style={{ padding: '20px' }}>
         <div className="container-fluid">
-          <h2 className="text-start me-5">Exclusive</h2>
+          <div className="d-flex align-items-center me-5">
+  <img 
+    src="/icon.png" 
+    alt="Exclusive Logo" 
+    style={{ width: '36px', height: '36px', objectFit: 'contain' }} 
+    className="me-2"
+  />
+  <h2 className="m-0 fw-bold">Exclusive</h2>
+</div>
+
+          
 
           <button
             className="navbar-toggler"
